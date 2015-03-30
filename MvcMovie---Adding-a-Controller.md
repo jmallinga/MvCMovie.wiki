@@ -6,6 +6,7 @@
 <li>ASP.NET MVC uses different controller classes (and different action methods) depending on the incoming URL.</li>
 <li>MVC uses /[Controller]/[ActionName]/[Parameters] to determine what code to invoke.</li>
 <li>In this example "HelloWorld" is the Controller</li>
+<li>I proved the controller by changing the syntax to "WorldHello".</li>
 
 
  
