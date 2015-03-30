@@ -7,3 +7,6 @@
 <li> in the New ASP.NET Project box I selected MVC then clicked OK</li> 
 <li> a new project opened up in Visual Studio with a message "Congratulations! You've created a project"</li>
 <li> I pressed 'Fn+F5' to begin the debugger, IIS Express was started and began to run my web app.</li>  
+
+
+<h2> Questions</h2>
