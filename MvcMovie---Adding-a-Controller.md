@@ -7,7 +7,7 @@
 <li>MVC uses /[Controller]/[ActionName]/[Parameters] to determine what code to invoke.</li>
 <li>In this example "HelloWorld" is the Controller</li>
 <li>I proved the controller by changing the syntax to "WorldHello".</li>
-<li>I attempted to modify the example to pass some parameter information from the URL to the controller.</li> 
+<li>I attempted to modify the example to pass the action name from the URL to the controller.</li> 
 
 
  
