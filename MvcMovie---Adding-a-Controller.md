@@ -8,6 +8,7 @@
 <li>In this example "HelloWorld" is the Controller</li>
 <li>I proved the controller by changing the syntax to "WorldHello".</li>
 <li>I attempted to modify the example to pass information to the action name from the URL.</li> 
+<li>Finally I was able to have information pass from the URL into the parameters via a string. </li>
 
 
  
