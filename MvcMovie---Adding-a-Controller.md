@@ -4,6 +4,7 @@
 
 <li>After adding code the default became <b>BOLDED</b></li>
 <li>ASP.NET MVC uses different controller classes (and different action methods) depending on the incoming URL.</li>
+<li>MVC uses /[Controller]/[ActionName]/[Parameters] to determine what code to invoke</li>
 
 
  
