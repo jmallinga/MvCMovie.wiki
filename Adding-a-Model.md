@@ -10,8 +10,16 @@
 <li>Each Movie will correspond to a row within a database table.</li>
 <li>Each property of the Movie class will map to a column in the table.</li>
 
-<h3>Added MovieDBContext class</h3>
+<h3>Added "MovieDBContext" class</h3>
 <li>Represents the Entity Framework movie database context</li>
 <li>Handles fetching, storing, and updating Movie class instances in a database</li>
 <li>The MovieDBContext derives from the DbContext base class provided by the Entity Framework.</li>
+
+<h3>Added statement "using System.Data.Entity;"</h3>
+<li>facilitates reference to "DbContext" and "DbSet"</li>
+<li>cleaned up and organized unused usings</li>
+
+
+
+
 
