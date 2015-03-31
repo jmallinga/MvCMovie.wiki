@@ -16,8 +16,14 @@
 <li>The MovieDBContext derives from the DbContext base class provided by the Entity Framework.</li>
 
 <h3>Added statement "using System.Data.Entity;"</h3>
-<li>facilitates reference to "DbContext" and "DbSet"</li>
-<li>cleaned up and organized unused usings</li>
+<li>Facilitates reference to "DbContext" and "DbSet"</li>
+<li>Cleaned up and organized unused usings</li>
+
+<h3>
+Questions:</h3>
+<ol>What is a DBContext<Movie>? (use the CH names "generics" and "collection".)</ol>
+<li>
+
 
 
 
