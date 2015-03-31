@@ -4,3 +4,8 @@
 <li>Utilize Entity Framework to define and work with these model classes.
 <li>Entity Framework uses a development paradigm called Code First (allows you to create model objects by writing simple classes.)
 <li>These are also known as POCO classes, from "plain-old CLR objects.
+
+<b>Created Model</b>
+<li>The Movie class will represent movies in a database. 
+<li>Each Movie will correspond to a row within a database table.</li>
+<li>Each property of the Movie class will map to a column in the table.</li>
