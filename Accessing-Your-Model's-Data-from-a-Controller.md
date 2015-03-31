@@ -20,8 +20,8 @@
 
 
 <h3>Questions<h3>
-<ol>The data type fields in the Movies table map from the Movies class which was created earlier in the exercise</ol>
-<ol>@model (because it is strongly typed)</ol>
-<ol>The database is located in the App_Data folder</ol>
+<li>The data type fields in the Movies table map from the Movies class which was created earlier in the exercise</li>
+<li>@model (because it is strongly typed)</li>
+<li>The database is located in the App_Data folder</li>
 
 
