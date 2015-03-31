@@ -1,4 +1,4 @@
-<h1>Welcome to the MvCMovie wiki!</h1>
+<h1>Intro to MVC</h1>
 
 <li> I first opened up Visual Studio </li>
 <li> On the 'Start Page' I selected 'New Project' </li>
