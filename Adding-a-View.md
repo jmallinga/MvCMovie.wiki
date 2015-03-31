@@ -6,7 +6,9 @@
 <li>I then created the Right click the MVC 5 View Page with (Layout Razor) in the Views\HelloWorld folder.
 <li>Inserted code to activate message from the new Index View.
 <li>When I tried to browse the "HelloWorld" controller thru the browser there was no significant change</li>
-<li><b>"The Index method in your controller didn't do much work; it simply ran the statement return View(), which specified that the method should use a view template file to render a response to the browser.</b></li>
+<li><b>"The Index method in your controller didn't do much work; it simply ran the statement return View(), which specified that the method should use a view template file to render a response to the browser."</b></li>
+
+<h3>Changing Views and Layout Pages</h3>
 
 
 <li>creating a list using the <Razor View Engine></li>
