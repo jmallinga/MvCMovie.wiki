@@ -21,8 +21,21 @@
 
 <h3>
 Questions:</h3>
-<ol>What is a DBContext<Movie>? (use the CH names "generics" and "collection".)</ol>
+<ol>What is a DBContext<Movie>? (use the C# names "generics" and "collection".)</ol>
 <li>
+
+<ol>What is the {get; set} snyntax and what does it do?</ol>
+<li>{get; set;} is an auto property that is shorthand for the following: 
+{
+    get
+    {
+        return this.name;
+    }
+    set
+    {
+        this.name = value;
+    }
+}</li>
 
 
 
