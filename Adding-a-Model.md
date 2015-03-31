@@ -9,3 +9,9 @@
 <li>The Movie class will represent movies in a database. 
 <li>Each Movie will correspond to a row within a database table.</li>
 <li>Each property of the Movie class will map to a column in the table.</li>
+
+<b>Added MovieDBContext class</b>
+<li>Represents the Entity Framework movie database context</li>
+<li>Handles fetching, storing, and updating Movie class instances in a database</li>
+<li>The MovieDBContext derives from the DbContext base class provided by the Entity Framework.</li>
+
