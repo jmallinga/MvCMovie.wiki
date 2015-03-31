@@ -22,7 +22,7 @@
 <h3>
 Questions:</h3>
 <ol>What is a DBContext<Movie>? (use the C# names "generics" and "collection".)</ol>
-<li>
+<li>???????Enter later??????????
 
 <ol>What is the {get; set} snyntax and what does it do?</ol>
 <li>{get; set;} is an auto property that is shorthand for the following: 
