@@ -10,3 +10,5 @@
 
 
 <h2> Questions</h2>
+
+[WWW] I just ready through everything and I really like all the comments and descriptions. It shows that you are really working to understand the concepts.
